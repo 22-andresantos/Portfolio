@@ -5,6 +5,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-direction: row;
   border-bottom: 1px solid rgba(30, 41, 59, 0.65);
   position: relative;
   z-index: 5;
@@ -48,28 +49,103 @@
   display: none;
 }
 
-.navigation .nav__contact {
-  display: flex;
+.navigation {
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 20px;
   padding: 11px 15px;
   border: 1px solid var(--color-border);
   border-radius: 8px;
   color: var(--color-text);
 }
 
+.navigation .nav__contact {
+  padding: 11px 15px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  color: var(--color-text);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .nav__contact svg {
   color: var(--color-frontend);
 }
 
-.navigation__contact text :hover {
-  transition: color var(--color-frontend) 0.2s ease;
+.navigation .nav__contact:hover {
+  border-color: #00c8ff;
+  color: #00c8ff;
 }
 
 .navigation a {
-  transition: color 0.2s ease;
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .navigation a:hover {
-  color: var(--color-text);
+  border-color: #00c8ff;
+  color: #00c8ff;
+}
+
+@media (max-width: 760px) {
+  .nav__menu-toggle {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    background: #0b1226;
+    color: #e2e8f0;
+    cursor: pointer;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 61px;
+    left: 0;
+    right: 0;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 9px;
+    background: #0b1226;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+  }
+
+  .navigation-open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .navigation a {
+    padding: 12px;
+  }
+
+  .navigation .nav__contact {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4px;
+  }
+
+  .nav__contact svg {
+    color: var(--color-frontend);
+  }
+
+  .navigation a:hover {
+    border-color: #00c8ff;
+    color: #00c8ff;
+  }
+
+  .navigation a:not(.nav__contact):hover {
+    background: rgba(0, 200, 255, 0.08);
+    border-radius: 6px;
+  }
 }

@@ -15,7 +15,7 @@ function Footer() {
 
       <p>
         Feito com curiosidade e código
-        <span className='footer__text-cyan'>.</span>
+        <span className='footer__text-cyan'></span>
       </p>
 
       <div className='footer__social-links'>
