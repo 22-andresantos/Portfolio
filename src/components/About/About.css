@@ -48,6 +48,91 @@
   margin-bottom: 0;
 }
 
+.about__actions {
+  display: flex;
+  margin: 20px 0 0 120px;
+}
+
+.about__resume-dialog {
+  width: min(900px, calc(100vw - 32px));
+  height: min(820px, calc(100vh - 40px));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(60, 79, 119, 0.7);
+  border-radius: 12px;
+  color: var(--color-text);
+  background: #080d1c;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+}
+
+.about__resume-dialog::backdrop {
+  background: rgba(2, 5, 14, 0.82);
+  backdrop-filter: blur(7px);
+}
+
+.about__resume-header {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about__resume-eyebrow {
+  color: var(--color-frontend);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.about__resume-header h2 {
+  margin: 4px 0 0;
+  font-size: 17px;
+  letter-spacing: -0.4px;
+}
+
+.about__resume-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.about__resume-download,
+.about__resume-close {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: 7px;
+  color: #cfd6e4;
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  transition:
+    color 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease;
+}
+
+.about__resume-download:hover,
+.about__resume-close:hover {
+  border-color: var(--color-frontend);
+  color: var(--color-frontend);
+  background: rgba(0, 200, 255, 0.07);
+}
+
+.about__resume-preview {
+  width: 100%;
+  height: calc(100% - 72px);
+  display: block;
+  border: 0;
+  background: #111827;
+}
+
 .about__gradient-text {
   color: transparent;
   background: linear-gradient(
@@ -74,5 +159,18 @@
     color: var(--color-text-muted);
     font-size: 13px;
     line-height: 1.9;
+  }
+
+  .about__actions {
+    justify-content: center;
+  }
+
+  .about__resume-dialog {
+    height: calc(100vh - 24px);
+  }
+
+  .about__actions {
+    display: flex;
+    margin: 20px 0 0 0px;
   }
 }

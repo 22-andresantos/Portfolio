@@ -1,4 +1,5 @@
 import { Code2 } from 'lucide-react';
+import useScrollReveal from '../../hooks/useScrollReveal.js';
 
 import './Technology.css';
 
@@ -22,8 +23,14 @@ const skills = [
 ];
 
 function Technology() {
+  const { ref, isVisible } = useScrollReveal();
+
   return (
-    <article className='specialties' id='especialidades'>
+    <article
+      ref={ref}
+      className={`specialties scroll-reveal ${isVisible ? 'scroll-reveal--visible' : ''}`}
+      id='especialidades'
+    >
       <div className='specialties__heading'>
         <div className='specialties__label'>
           <span>02</span> Minhas especialidades

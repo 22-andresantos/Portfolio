@@ -1,4 +1,5 @@
 import './Project.css';
+import useScrollReveal from '../../hooks/useScrollReveal.js';
 import standImage from '../../images/Stand.png';
 import preciosaImage from '../../images/Preciosa.png';
 
@@ -28,8 +29,14 @@ const projects = [
 ];
 
 function Project() {
+  const { ref, isVisible } = useScrollReveal();
+
   return (
-    <section className='project ' id='projetos'>
+    <section
+      ref={ref}
+      className={`project scroll-reveal ${isVisible ? 'scroll-reveal--visible' : ''}`}
+      id='projetos'
+    >
       <div className='project__heading'>
         <div>
           <div className='project__label'>

@@ -1,11 +1,18 @@
 import { Mail } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
+import useScrollReveal from '../../hooks/useScrollReveal.js';
 
 import './Contact.css';
 
 function Contact() {
+  const { ref, isVisible } = useScrollReveal();
+
   return (
-    <section className='contact ' id='contato'>
+    <section
+      ref={ref}
+      className={`contact scroll-reveal ${isVisible ? 'scroll-reveal--visible' : ''}`}
+      id='contato'
+    >
       <div className='contact__panel'>
         <div className='contact__orb' />
         <div className='contact__label'>
