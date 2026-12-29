@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "meu-portfolio-six-drab\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://andre-santos-portifolio.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
