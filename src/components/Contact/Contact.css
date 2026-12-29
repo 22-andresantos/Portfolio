@@ -1,0 +1,131 @@
+.contact {
+  padding: 4px 0 90px;
+}
+
+.contact h2 {
+  margin: 22px 0 20px;
+  font-size: clamp(27px, 4vw, 42px);
+  line-height: 1.35;
+  letter-spacing: -1.9px;
+}
+
+.contact__panel {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  margin: 0;
+  padding: 45px 56px;
+  border: 1px solid rgba(60, 79, 119, 0.5);
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(110deg, #0b1226 15%, #10112b 100%);
+}
+
+.contact__panel > :not(.contact__orb) {
+  position: relative;
+  z-index: 1;
+}
+
+.contact__panel > p {
+  max-width: 480px;
+  margin: 0 0 25px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.contact__panel small {
+  margin-top: 10px;
+  color: #74829a;
+  font-size: 9px;
+}
+
+.contact__orb {
+  position: absolute;
+  top: -210px;
+  right: -65px;
+  width: 460px;
+  height: 460px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 130deg,
+    rgba(0, 200, 255, 0.15),
+    rgba(37, 99, 235, 0.05),
+    rgba(168, 85, 247, 0.16),
+    rgba(0, 200, 255, 0.09)
+  );
+  filter: blur(40px);
+  opacity: 0.7;
+}
+
+.contact__label {
+  color: #91a0b7;
+}
+
+.contact__label span {
+  color: var(--color-frontend);
+  font: 600 10px var(--font-heading);
+  letter-spacing: 0.5px;
+}
+
+.contact__gradient-text {
+  color: transparent;
+  background: linear-gradient(
+    90deg,
+    #00c8ff 0%,
+    #2563eb 44%,
+    #7c3aed 76%,
+    #a855f7 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #00c8ff;
+  outline-offset: 4px;
+}
+
+.contact__button {
+  width: 400px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 760px) {
+  .contact {
+    padding-bottom: 60px;
+  }
+
+  .contact__panel {
+    min-height: 355px;
+    padding: 33px 25px;
+  }
+
+  .contact__orb {
+    right: -265px;
+  }
+}
+
+@media (max-width: 450px) {
+  .contact {
+    padding: 0 30px 50px;
+  }
+
+  .contact__panel {
+    padding-inline: 20px;
+    align-items: center;
+  }
+
+  .contact__button {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+  }
+}

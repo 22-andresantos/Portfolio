@@ -53,6 +53,11 @@ a {
   text-decoration: none;
 }
 
+::selection {
+  color: #050816;
+  background: #00c8ff;
+}
+
 button {
   font: inherit;
 }
@@ -62,24 +67,6 @@ h2,
 h3,
 h4 {
   font-family: var(--font-heading);
-}
-
-::selection {
-  color: #050816;
-  background: #00c8ff;
-}
-
-.gradient-text {
-  color: transparent;
-  background: linear-gradient(
-    90deg,
-    #00c8ff 0%,
-    #2563eb 44%,
-    #7c3aed 76%,
-    #a855f7 100%
-  );
-  background-clip: text;
-  -webkit-background-clip: text;
 }
 
 .button {
@@ -122,103 +109,12 @@ h4 {
   background: rgba(255, 255, 255, 0.04);
 }
 
-.contact h2 {
-  margin: 0;
-  font-size: clamp(27px, 4vw, 42px);
-  line-height: 1.35;
-  letter-spacing: -1.9px;
-}
-
-.contact {
-  padding-top: 4px;
-  padding-bottom: 90px;
-}
-.contact-panel {
-  min-height: 350px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  position: relative;
-  padding: 45px 56px;
-  border: 1px solid rgba(60, 79, 119, 0.5);
-  border-radius: 12px;
-  overflow: hidden;
-  background: linear-gradient(110deg, #0b1226 15%, #10112b 100%);
-}
-.contact-panel > :not(.contact-orb) {
-  position: relative;
-  z-index: 1;
-}
-.contact-orb {
-  position: absolute;
-  top: -210px;
-  right: -65px;
-  width: 460px;
-  height: 460px;
-  border-radius: 50%;
-  background: conic-gradient(
-    from 130deg,
-    rgba(0, 200, 255, 0.15),
-    rgba(37, 99, 235, 0.05),
-    rgba(168, 85, 247, 0.16),
-    rgba(0, 200, 255, 0.09)
-  );
-  filter: blur(40px);
-  opacity: 0.7;
-}
-.contact h2 {
-  margin: 22px 0 10px;
-}
-.contact-panel > p {
-  max-width: 480px;
-  margin: 0 0 20px;
-  color: var(--color-text-muted);
-  font-size: 11px;
-  line-height: 1.8;
-}
-.contact-panel small {
-  margin-top: 10px;
-  color: #74829a;
-  font-size: 9px;
-}
-
 a:focus-visible,
 button:focus-visible {
   outline: 2px solid #00c8ff;
   outline-offset: 4px;
 }
 
-@media (max-width: 760px) {
-  .section-wrap,
-  .site-header {
-    width: min(100% - 42px, 540px);
-  }
-  .site-header {
-    height: 70px;
-  }
-
-  .contact {
-    padding-bottom: 60px;
-  }
-  .contact-panel {
-    min-height: 355px;
-    padding: 33px 25px;
-  }
-  .contact-orb {
-    right: -265px;
-  }
-}
-
-@media (max-width: 390px) {
-  .button {
-    width: 100%;
-  }
-
-  .contact-panel {
-    padding-inline: 20px;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

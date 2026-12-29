@@ -56,35 +56,17 @@
 
 .project__visual {
   height: 195px;
-  display: grid;
-  place-items: center;
   position: relative;
   overflow: hidden;
-  background:
-    radial-gradient(
-      ellipse at 50% 70%,
-      color-mix(in srgb, var(--project-accent) 15%, transparent),
-      transparent 60%
-    ),
-    #0c142a;
+  background: #0c142a;
 }
 
-.project__visual-grid {
-  position: absolute;
-  inset: 0;
-  opacity: 0.5;
-  background-image:
-    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
-  background-size: 28px 28px;
-  mask-image: radial-gradient(ellipse at center, black, transparent 74%);
-}
-
-.project__visual-symbol {
-  color: var(--project-accent);
-  font: 500 76px var(--font-heading);
-  text-shadow: 0 0 45px
-    color-mix(in srgb, var(--project-accent) 55%, transparent);
+.project__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
 .project__number {
@@ -117,6 +99,18 @@
   color: var(--color-text-muted);
   font-size: 10px;
   line-height: 1.75;
+}
+
+.project__link {
+  display: inline-block;
+  margin: 14px 14px 0 0;
+  color: var(--project-accent);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.project__link:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 760px) {
